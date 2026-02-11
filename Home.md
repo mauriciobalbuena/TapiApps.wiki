@@ -1,4 +1,4 @@
-``Welcome to the TapiApps wiki!
+### **Welcome to the TapiApps wiki!**
 
 Misión
 Somos TapiApps, ofrecemos soluciones de software para optimizar y automatizar procesos en empresas que mantienen su propio procesamiento de datos para el centro de soporte a tiendas, siguiendo estándares internacionales y enfocándonos en la escalabilidad. 
